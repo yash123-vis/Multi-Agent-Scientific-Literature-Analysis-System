@@ -360,21 +360,6 @@ Contributions are welcome. Useful areas include:
 - Domain-specific research workflows
 - Tests, documentation, and usability improvements
 
-Please include a clear description of the change and relevant tests with each pull request.
-
-## 📚 Acknowledgements
-
-This project is based on adapting and extending the open-source **Agentic AI Research Assistant** starter repository:
-
-[denizalacam/agentic-ai-research-assistant](https://github.com/denizalacam/agentic-ai-research-assistant)
-
-Retain the upstream licence and required copyright notices when reusing its code. Clearly describe your own modifications and do not present inherited code as entirely original work.
-
-## 📄 License
-
-Review the upstream repository's `LICENSE` file before redistributing modified code. Preserve applicable licence terms and notices, and add your own licence only when it is compatible with the upstream terms.
-
----
 
 <div align="center">
 
